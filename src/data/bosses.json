@@ -1,0 +1,1898 @@
+[
+  {
+    "id": "million",
+    "label": "Million",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 6
+    },
+    "effects": []
+  },
+  {
+    "id": "billion",
+    "label": "Billion",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 9
+    },
+    "effects": [
+      "log_scale"
+    ]
+  },
+  {
+    "id": "trillion",
+    "label": "Trillion",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 12
+    },
+    "effects": [
+      "damage_delay"
+    ]
+  },
+  {
+    "id": "10_15",
+    "label": "10^15",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 15
+    },
+    "effects": []
+  },
+  {
+    "id": "singularity_lord_17",
+    "label": "Singularity Lord",
+    "emoji": "🧟",
+    "hp": {
+      "m": 8.47,
+      "e": 17
+    },
+    "effects": [
+      "delayed_display",
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "10_18",
+    "label": "10^18",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 18
+    },
+    "effects": []
+  },
+  {
+    "id": "dark_specter_18",
+    "label": "Dark Specter",
+    "emoji": "👹",
+    "hp": {
+      "m": 8.85,
+      "e": 18
+    },
+    "effects": []
+  },
+  {
+    "id": "10_25",
+    "label": "10^25",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 25
+    },
+    "effects": []
+  },
+  {
+    "id": "crystal_spirit_25",
+    "label": "Crystal Spirit",
+    "emoji": "💨",
+    "hp": {
+      "m": 3.36,
+      "e": 25
+    },
+    "effects": []
+  },
+  {
+    "id": "frozen_serpent_28",
+    "label": "Frozen Serpent",
+    "emoji": "🔥",
+    "hp": {
+      "m": 5.85,
+      "e": 28
+    },
+    "effects": [
+      "gain_hp_over_time",
+      "delayed_display"
+    ]
+  },
+  {
+    "id": "10_30",
+    "label": "10^30",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 30
+    },
+    "effects": []
+  },
+  {
+    "id": "10_35",
+    "label": "10^35",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 35
+    },
+    "effects": []
+  },
+  {
+    "id": "crystal_demon_35",
+    "label": "Crystal Demon",
+    "emoji": "🐉",
+    "hp": {
+      "m": 1.27,
+      "e": 35
+    },
+    "effects": [
+      "damage_delay",
+      "reduce_repeated_damage"
+    ]
+  },
+  {
+    "id": "infernal_serpent_36",
+    "label": "Infernal Serpent",
+    "emoji": "👿",
+    "hp": {
+      "m": 4.66,
+      "e": 36
+    },
+    "effects": []
+  },
+  {
+    "id": "crystal_destroyer_36",
+    "label": "Crystal Destroyer",
+    "emoji": "🎃",
+    "hp": {
+      "m": 7.5,
+      "e": 36
+    },
+    "effects": [
+      "random_hp_jump"
+    ]
+  },
+  {
+    "id": "10_40",
+    "label": "10^40",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 40
+    },
+    "effects": [
+      "randomize_damage"
+    ]
+  },
+  {
+    "id": "shattered_serpent_48",
+    "label": "Shattered Serpent",
+    "emoji": "👺",
+    "hp": {
+      "m": 7.39,
+      "e": 48
+    },
+    "effects": [
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "dark_beast_49",
+    "label": "Dark Beast",
+    "emoji": "👹",
+    "hp": {
+      "m": 4.33,
+      "e": 49
+    },
+    "effects": [
+      "delayed_display"
+    ]
+  },
+  {
+    "id": "atom",
+    "label": "Atom",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 50
+    },
+    "effects": []
+  },
+  {
+    "id": "quantum_king_50",
+    "label": "Quantum King",
+    "emoji": "👽",
+    "hp": {
+      "m": 7.5,
+      "e": 50
+    },
+    "effects": [
+      "random_hp_jump"
+    ]
+  },
+  {
+    "id": "crystal_dragon_55",
+    "label": "Crystal Dragon",
+    "emoji": "👽",
+    "hp": {
+      "m": 1.05,
+      "e": 55
+    },
+    "effects": []
+  },
+  {
+    "id": "dark_demon_56",
+    "label": "Dark Demon",
+    "emoji": "🧌",
+    "hp": {
+      "m": 9.9,
+      "e": 56
+    },
+    "effects": [
+      "sudden_weakness",
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "iron_lord_57",
+    "label": "Iron Lord",
+    "emoji": "👁️",
+    "hp": {
+      "m": 4.82,
+      "e": 57
+    },
+    "effects": []
+  },
+  {
+    "id": "singularity_serpent_57",
+    "label": "Singularity Serpent",
+    "emoji": "🌑",
+    "hp": {
+      "m": 6.69,
+      "e": 57
+    },
+    "effects": [
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "demon_specter_60",
+    "label": "Demon Specter",
+    "emoji": "🌋",
+    "hp": {
+      "m": 4.38,
+      "e": 60
+    },
+    "effects": [
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "shadow_demon_62",
+    "label": "Shadow Demon",
+    "emoji": "👁️",
+    "hp": {
+      "m": 2.35,
+      "e": 62
+    },
+    "effects": []
+  },
+  {
+    "id": "corrupt_demon_65",
+    "label": "Corrupt Demon",
+    "emoji": "👁️",
+    "hp": {
+      "m": 9.33,
+      "e": 65
+    },
+    "effects": [
+      "log_scale",
+      "randomize_damage"
+    ]
+  },
+  {
+    "id": "shadow_titan_68",
+    "label": "Shadow Titan",
+    "emoji": "🧛",
+    "hp": {
+      "m": 9.74,
+      "e": 68
+    },
+    "effects": []
+  },
+  {
+    "id": "frozen_ruler_70",
+    "label": "Frozen Ruler",
+    "emoji": "💨",
+    "hp": {
+      "m": 4.33,
+      "e": 70
+    },
+    "effects": [
+      "damage_delay",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "crystal_beast_71",
+    "label": "Crystal Beast",
+    "emoji": "💥",
+    "hp": {
+      "m": 1.47,
+      "e": 71
+    },
+    "effects": [
+      "min_damage_threshold",
+      "delayed_display"
+    ]
+  },
+  {
+    "id": "galaxy",
+    "label": "Galaxy",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 75
+    },
+    "effects": []
+  },
+  {
+    "id": "crystal_demon_77",
+    "label": "Crystal Demon",
+    "emoji": "🌋",
+    "hp": {
+      "m": 2.51,
+      "e": 77
+    },
+    "effects": [
+      "randomize_damage",
+      "damage_delay"
+    ]
+  },
+  {
+    "id": "frozen_goliath_79",
+    "label": "Frozen Goliath",
+    "emoji": "🤖",
+    "hp": {
+      "m": 2.05,
+      "e": 79
+    },
+    "effects": [
+      "damage_delay",
+      "randomize_damage"
+    ]
+  },
+  {
+    "id": "corrupt_lord_82",
+    "label": "Corrupt Lord",
+    "emoji": "🧟",
+    "hp": {
+      "m": 8.06,
+      "e": 82
+    },
+    "effects": []
+  },
+  {
+    "id": "elder_emperor_83",
+    "label": "Elder Emperor",
+    "emoji": "👽",
+    "hp": {
+      "m": 5.33,
+      "e": 83
+    },
+    "effects": []
+  },
+  {
+    "id": "iron_titan_84",
+    "label": "Iron Titan",
+    "emoji": "💨",
+    "hp": {
+      "m": 5.48,
+      "e": 84
+    },
+    "effects": [
+      "sudden_weakness"
+    ]
+  },
+  {
+    "id": "eternal_beast_90",
+    "label": "Eternal Beast",
+    "emoji": "🧟",
+    "hp": {
+      "m": 3.12,
+      "e": 90
+    },
+    "effects": []
+  },
+  {
+    "id": "shadow_emperor_92",
+    "label": "Shadow Emperor",
+    "emoji": "👁️",
+    "hp": {
+      "m": 7.78,
+      "e": 92
+    },
+    "effects": []
+  },
+  {
+    "id": "singularity_demon_92",
+    "label": "Singularity Demon",
+    "emoji": "👹",
+    "hp": {
+      "m": 9.66,
+      "e": 92
+    },
+    "effects": [
+      "damage_delay",
+      "log_scale"
+    ]
+  },
+  {
+    "id": "quantum_beast_94",
+    "label": "Quantum Beast",
+    "emoji": "👽",
+    "hp": {
+      "m": 4.64,
+      "e": 94
+    },
+    "effects": []
+  },
+  {
+    "id": "googol",
+    "label": "Googol",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 100
+    },
+    "effects": [
+      "randomize_damage"
+    ]
+  },
+  {
+    "id": "crystal_spirit_100",
+    "label": "Crystal Spirit",
+    "emoji": "☠️",
+    "hp": {
+      "m": 5.84,
+      "e": 100
+    },
+    "effects": []
+  },
+  {
+    "id": "singularity_beast_107",
+    "label": "Singularity Beast",
+    "emoji": "👺",
+    "hp": {
+      "m": 1.19,
+      "e": 107
+    },
+    "effects": [
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "elder_emperor_107",
+    "label": "Elder Emperor",
+    "emoji": "👺",
+    "hp": {
+      "m": 5.01,
+      "e": 107
+    },
+    "effects": [
+      "sudden_weakness"
+    ]
+  },
+  {
+    "id": "shattered_guardian_107",
+    "label": "Shattered Guardian",
+    "emoji": "🌋",
+    "hp": {
+      "m": 8.95,
+      "e": 107
+    },
+    "effects": [
+      "random_hp_jump",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "shattered_titan_109",
+    "label": "Shattered Titan",
+    "emoji": "🌑",
+    "hp": {
+      "m": 5.4,
+      "e": 109
+    },
+    "effects": [
+      "reduce_damage_low_hp",
+      "random_hp_jump"
+    ]
+  },
+  {
+    "id": "quantum_dragon_110",
+    "label": "Quantum Dragon",
+    "emoji": "👺",
+    "hp": {
+      "m": 8.35,
+      "e": 110
+    },
+    "effects": [
+      "divide_damage",
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "frozen_specter_115",
+    "label": "Frozen Specter",
+    "emoji": "🌑",
+    "hp": {
+      "m": 3.93,
+      "e": 115
+    },
+    "effects": [
+      "gain_hp_over_time",
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "quantum_titan_121",
+    "label": "Quantum Titan",
+    "emoji": "👿",
+    "hp": {
+      "m": 6.69,
+      "e": 121
+    },
+    "effects": []
+  },
+  {
+    "id": "quasar",
+    "label": "Quasar",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 125
+    },
+    "effects": []
+  },
+  {
+    "id": "shattered_goliath_132",
+    "label": "Shattered Goliath",
+    "emoji": "👿",
+    "hp": {
+      "m": 8.77,
+      "e": 132
+    },
+    "effects": [
+      "delayed_display",
+      "sudden_weakness"
+    ]
+  },
+  {
+    "id": "infernal_guardian_140",
+    "label": "Infernal Guardian",
+    "emoji": "🧟",
+    "hp": {
+      "m": 3.16,
+      "e": 140
+    },
+    "effects": [
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "universe",
+    "label": "Universe",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 150
+    },
+    "effects": []
+  },
+  {
+    "id": "eternal_goliath_151",
+    "label": "Eternal Goliath",
+    "emoji": "🔥",
+    "hp": {
+      "m": 1.84,
+      "e": 151
+    },
+    "effects": [
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "void_phantom_151",
+    "label": "Void Phantom",
+    "emoji": "🎃",
+    "hp": {
+      "m": 3.56,
+      "e": 151
+    },
+    "effects": [
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "shadow_guardian_157",
+    "label": "Shadow Guardian",
+    "emoji": "💥",
+    "hp": {
+      "m": 4.11,
+      "e": 157
+    },
+    "effects": []
+  },
+  {
+    "id": "infernal_demon_158",
+    "label": "Infernal Demon",
+    "emoji": "🧟",
+    "hp": {
+      "m": 4.3,
+      "e": 158
+    },
+    "effects": [
+      "sudden_weakness"
+    ]
+  },
+  {
+    "id": "cursed_dragon_160",
+    "label": "Cursed Dragon",
+    "emoji": "🧌",
+    "hp": {
+      "m": 8.29,
+      "e": 160
+    },
+    "effects": []
+  },
+  {
+    "id": "nebula",
+    "label": "Nebula",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 175
+    },
+    "effects": []
+  },
+  {
+    "id": "shattered_serpent_181",
+    "label": "Shattered Serpent",
+    "emoji": "🐉",
+    "hp": {
+      "m": 8.79,
+      "e": 181
+    },
+    "effects": [
+      "sudden_weakness"
+    ]
+  },
+  {
+    "id": "god_demon_183",
+    "label": "God Demon",
+    "emoji": "👿",
+    "hp": {
+      "m": 3.05,
+      "e": 183
+    },
+    "effects": [
+      "log_scale"
+    ]
+  },
+  {
+    "id": "iron_destroyer_183",
+    "label": "Iron Destroyer",
+    "emoji": "👁️",
+    "hp": {
+      "m": 5.97,
+      "e": 183
+    },
+    "effects": [
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "shattered_dragon_185",
+    "label": "Shattered Dragon",
+    "emoji": "🧌",
+    "hp": {
+      "m": 1.25,
+      "e": 185
+    },
+    "effects": [
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "god_guardian_186",
+    "label": "God Guardian",
+    "emoji": "💥",
+    "hp": {
+      "m": 1.76,
+      "e": 186
+    },
+    "effects": [
+      "heal_on_small_hits",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "corrupt_spirit_191",
+    "label": "Corrupt Spirit",
+    "emoji": "🧟",
+    "hp": {
+      "m": 1.02,
+      "e": 191
+    },
+    "effects": []
+  },
+  {
+    "id": "shattered_specter_196",
+    "label": "Shattered Specter",
+    "emoji": "👺",
+    "hp": {
+      "m": 5.83,
+      "e": 196
+    },
+    "effects": []
+  },
+  {
+    "id": "multiverse",
+    "label": "Multiverse",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 200
+    },
+    "effects": []
+  },
+  {
+    "id": "cursed_lord_200",
+    "label": "Cursed Lord",
+    "emoji": "🧌",
+    "hp": {
+      "m": 3.4,
+      "e": 200
+    },
+    "effects": [
+      "delayed_display"
+    ]
+  },
+  {
+    "id": "god_guardian_207",
+    "label": "God Guardian",
+    "emoji": "🧛",
+    "hp": {
+      "m": 9.19,
+      "e": 207
+    },
+    "effects": [
+      "sudden_weakness",
+      "log_scale"
+    ]
+  },
+  {
+    "id": "crystal_lord_208",
+    "label": "Crystal Lord",
+    "emoji": "💥",
+    "hp": {
+      "m": 1.35,
+      "e": 208
+    },
+    "effects": []
+  },
+  {
+    "id": "dark_dragon_208",
+    "label": "Dark Dragon",
+    "emoji": "🌋",
+    "hp": {
+      "m": 5.62,
+      "e": 208
+    },
+    "effects": [
+      "log_scale"
+    ]
+  },
+  {
+    "id": "eternal_serpent_209",
+    "label": "Eternal Serpent",
+    "emoji": "👺",
+    "hp": {
+      "m": 4.65,
+      "e": 209
+    },
+    "effects": [
+      "divide_damage"
+    ]
+  },
+  {
+    "id": "quantum_lord_211",
+    "label": "Quantum Lord",
+    "emoji": "☠️",
+    "hp": {
+      "m": 8.87,
+      "e": 211
+    },
+    "effects": []
+  },
+  {
+    "id": "elder_serpent_222",
+    "label": "Elder Serpent",
+    "emoji": "👽",
+    "hp": {
+      "m": 7.85,
+      "e": 222
+    },
+    "effects": [
+      "randomize_damage",
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "singularity_emperor_223",
+    "label": "Singularity Emperor",
+    "emoji": "🐉",
+    "hp": {
+      "m": 6.12,
+      "e": 223
+    },
+    "effects": [
+      "divide_damage"
+    ]
+  },
+  {
+    "id": "void_king_224",
+    "label": "Void King",
+    "emoji": "💥",
+    "hp": {
+      "m": 1.19,
+      "e": 224
+    },
+    "effects": [
+      "reduce_repeated_damage",
+      "log_scale"
+    ]
+  },
+  {
+    "id": "comet",
+    "label": "Comet",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 225
+    },
+    "effects": []
+  },
+  {
+    "id": "supreme_serpent_228",
+    "label": "Supreme Serpent",
+    "emoji": "👿",
+    "hp": {
+      "m": 3.32,
+      "e": 228
+    },
+    "effects": [
+      "random_hp_jump",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "god_dragon_232",
+    "label": "God Dragon",
+    "emoji": "🌑",
+    "hp": {
+      "m": 4.78,
+      "e": 232
+    },
+    "effects": [
+      "reduce_repeated_damage",
+      "sudden_weakness"
+    ]
+  },
+  {
+    "id": "frozen_beast_235",
+    "label": "Frozen Beast",
+    "emoji": "💨",
+    "hp": {
+      "m": 5.29,
+      "e": 235
+    },
+    "effects": [
+      "sudden_weakness",
+      "log_scale"
+    ]
+  },
+  {
+    "id": "demon_dragon_235",
+    "label": "Demon Dragon",
+    "emoji": "🧛",
+    "hp": {
+      "m": 5.77,
+      "e": 235
+    },
+    "effects": [
+      "divide_damage"
+    ]
+  },
+  {
+    "id": "infernal_specter_240",
+    "label": "Infernal Specter",
+    "emoji": "🌑",
+    "hp": {
+      "m": 4.27,
+      "e": 240
+    },
+    "effects": [
+      "random_hp_jump"
+    ]
+  },
+  {
+    "id": "corrupt_demon_243",
+    "label": "Corrupt Demon",
+    "emoji": "☠️",
+    "hp": {
+      "m": 2.24,
+      "e": 243
+    },
+    "effects": []
+  },
+  {
+    "id": "elder_phantom_244",
+    "label": "Elder Phantom",
+    "emoji": "👾",
+    "hp": {
+      "m": 5.63,
+      "e": 244
+    },
+    "effects": [
+      "min_damage_threshold",
+      "random_hp_jump"
+    ]
+  },
+  {
+    "id": "frozen_spirit_246",
+    "label": "Frozen Spirit",
+    "emoji": "👾",
+    "hp": {
+      "m": 3.51,
+      "e": 246
+    },
+    "effects": [
+      "min_damage_threshold",
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "blackhole",
+    "label": "Blackhole",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 250
+    },
+    "effects": []
+  },
+  {
+    "id": "crystal_destroyer_263",
+    "label": "Crystal Destroyer",
+    "emoji": "🔥",
+    "hp": {
+      "m": 5.08,
+      "e": 263
+    },
+    "effects": [
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "infernal_lord_263",
+    "label": "Infernal Lord",
+    "emoji": "🌑",
+    "hp": {
+      "m": 8.25,
+      "e": 263
+    },
+    "effects": [
+      "reduce_repeated_damage"
+    ]
+  },
+  {
+    "id": "crystal_specter_266",
+    "label": "Crystal Specter",
+    "emoji": "🌋",
+    "hp": {
+      "m": 6.61,
+      "e": 266
+    },
+    "effects": [
+      "log_scale",
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "frozen_specter_266",
+    "label": "Frozen Specter",
+    "emoji": "👹",
+    "hp": {
+      "m": 9.61,
+      "e": 266
+    },
+    "effects": [
+      "reduce_repeated_damage",
+      "random_hp_jump"
+    ]
+  },
+  {
+    "id": "infernal_specter_268",
+    "label": "Infernal Specter",
+    "emoji": "☠️",
+    "hp": {
+      "m": 2.33,
+      "e": 268
+    },
+    "effects": [
+      "min_damage_threshold",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "iron_phantom_270",
+    "label": "Iron Phantom",
+    "emoji": "🔥",
+    "hp": {
+      "m": 2.79,
+      "e": 270
+    },
+    "effects": [
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "crystal_king_273",
+    "label": "Crystal King",
+    "emoji": "👾",
+    "hp": {
+      "m": 5.52,
+      "e": 273
+    },
+    "effects": [
+      "random_hp_jump",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "supernova",
+    "label": "Supernova",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 275
+    },
+    "effects": []
+  },
+  {
+    "id": "shadow_destroyer_280",
+    "label": "Shadow Destroyer",
+    "emoji": "👽",
+    "hp": {
+      "m": 2.93,
+      "e": 280
+    },
+    "effects": [
+      "reduce_repeated_damage",
+      "randomize_damage"
+    ]
+  },
+  {
+    "id": "frozen_guardian_283",
+    "label": "Frozen Guardian",
+    "emoji": "🧌",
+    "hp": {
+      "m": 6.8,
+      "e": 283
+    },
+    "effects": [
+      "delayed_display",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "demon_titan_285",
+    "label": "Demon Titan",
+    "emoji": "👾",
+    "hp": {
+      "m": 1.76,
+      "e": 285
+    },
+    "effects": [
+      "min_damage_threshold",
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "singularity_ruler_287",
+    "label": "Singularity Ruler",
+    "emoji": "🔥",
+    "hp": {
+      "m": 7.29,
+      "e": 287
+    },
+    "effects": [
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "centillion",
+    "label": "Centillion",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 300
+    },
+    "effects": [
+      "sudden_weakness"
+    ]
+  },
+  {
+    "id": "void_lord_302",
+    "label": "Void Lord",
+    "emoji": "👽",
+    "hp": {
+      "m": 4.5,
+      "e": 302
+    },
+    "effects": []
+  },
+  {
+    "id": "dark_guardian_303",
+    "label": "Dark Guardian",
+    "emoji": "☠️",
+    "hp": {
+      "m": 3.83,
+      "e": 303
+    },
+    "effects": []
+  },
+  {
+    "id": "void_guardian_305",
+    "label": "Void Guardian",
+    "emoji": "👽",
+    "hp": {
+      "m": 2.89,
+      "e": 305
+    },
+    "effects": [
+      "gain_hp_over_time",
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "quantum_destroyer_307",
+    "label": "Quantum Destroyer",
+    "emoji": "👁️",
+    "hp": {
+      "m": 3.94,
+      "e": 307
+    },
+    "effects": [
+      "random_hp_jump",
+      "log_scale"
+    ]
+  },
+  {
+    "id": "supreme_phantom_307",
+    "label": "Supreme Phantom",
+    "emoji": "💨",
+    "hp": {
+      "m": 8.39,
+      "e": 307
+    },
+    "effects": []
+  },
+  {
+    "id": "quantum_dragon_308",
+    "label": "Quantum Dragon",
+    "emoji": "🌋",
+    "hp": {
+      "m": 8.31,
+      "e": 308
+    },
+    "effects": []
+  },
+  {
+    "id": "vortex",
+    "label": "Vortex",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 325
+    },
+    "effects": []
+  },
+  {
+    "id": "eternal_guardian_326",
+    "label": "Eternal Guardian",
+    "emoji": "🐉",
+    "hp": {
+      "m": 5.31,
+      "e": 326
+    },
+    "effects": []
+  },
+  {
+    "id": "corrupt_emperor_326",
+    "label": "Corrupt Emperor",
+    "emoji": "🌑",
+    "hp": {
+      "m": 9.76,
+      "e": 326
+    },
+    "effects": []
+  },
+  {
+    "id": "demon_dragon_327",
+    "label": "Demon Dragon",
+    "emoji": "👺",
+    "hp": {
+      "m": 2.97,
+      "e": 327
+    },
+    "effects": []
+  },
+  {
+    "id": "corrupt_guardian_328",
+    "label": "Corrupt Guardian",
+    "emoji": "👹",
+    "hp": {
+      "m": 6.11,
+      "e": 328
+    },
+    "effects": [
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "eternal_guardian_330",
+    "label": "Eternal Guardian",
+    "emoji": "☠️",
+    "hp": {
+      "m": 2.43,
+      "e": 330
+    },
+    "effects": []
+  },
+  {
+    "id": "cursed_dragon_330",
+    "label": "Cursed Dragon",
+    "emoji": "🧌",
+    "hp": {
+      "m": 7.25,
+      "e": 330
+    },
+    "effects": []
+  },
+  {
+    "id": "quantum_emperor_331",
+    "label": "Quantum Emperor",
+    "emoji": "👽",
+    "hp": {
+      "m": 6.14,
+      "e": 331
+    },
+    "effects": [
+      "delayed_display",
+      "sudden_weakness"
+    ]
+  },
+  {
+    "id": "demon_dragon_332",
+    "label": "Demon Dragon",
+    "emoji": "👿",
+    "hp": {
+      "m": 2.13,
+      "e": 332
+    },
+    "effects": [
+      "delayed_display"
+    ]
+  },
+  {
+    "id": "god_destroyer_336",
+    "label": "God Destroyer",
+    "emoji": "🌑",
+    "hp": {
+      "m": 6.17,
+      "e": 336
+    },
+    "effects": [
+      "sudden_weakness",
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "cursed_emperor_342",
+    "label": "Cursed Emperor",
+    "emoji": "👿",
+    "hp": {
+      "m": 8.27,
+      "e": 342
+    },
+    "effects": [
+      "reduce_damage_low_hp",
+      "damage_delay"
+    ]
+  },
+  {
+    "id": "crystal_king_345",
+    "label": "Crystal King",
+    "emoji": "🐉",
+    "hp": {
+      "m": 2.61,
+      "e": 345
+    },
+    "effects": [
+      "random_hp_jump",
+      "randomize_damage"
+    ]
+  },
+  {
+    "id": "iron_phantom_348",
+    "label": "Iron Phantom",
+    "emoji": "👽",
+    "hp": {
+      "m": 8.36,
+      "e": 348
+    },
+    "effects": [
+      "damage_delay",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "void",
+    "label": "Void",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 350
+    },
+    "effects": []
+  },
+  {
+    "id": "supreme_specter_353",
+    "label": "Supreme Specter",
+    "emoji": "🧟",
+    "hp": {
+      "m": 2.69,
+      "e": 353
+    },
+    "effects": []
+  },
+  {
+    "id": "demon_ruler_353",
+    "label": "Demon Ruler",
+    "emoji": "🌓",
+    "hp": {
+      "m": 7.64,
+      "e": 353
+    },
+    "effects": [
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "iron_ruler_359",
+    "label": "Iron Ruler",
+    "emoji": "🎃",
+    "hp": {
+      "m": 8.3,
+      "e": 359
+    },
+    "effects": [
+      "sudden_weakness",
+      "randomize_damage"
+    ]
+  },
+  {
+    "id": "infernal_spirit_360",
+    "label": "Infernal Spirit",
+    "emoji": "☠️",
+    "hp": {
+      "m": 2.77,
+      "e": 360
+    },
+    "effects": [
+      "delayed_display"
+    ]
+  },
+  {
+    "id": "demon_ruler_360",
+    "label": "Demon Ruler",
+    "emoji": "🤖",
+    "hp": {
+      "m": 4.16,
+      "e": 360
+    },
+    "effects": []
+  },
+  {
+    "id": "elder_demon_361",
+    "label": "Elder Demon",
+    "emoji": "🧛",
+    "hp": {
+      "m": 3.87,
+      "e": 361
+    },
+    "effects": []
+  },
+  {
+    "id": "dark_king_361",
+    "label": "Dark King",
+    "emoji": "👿",
+    "hp": {
+      "m": 8.49,
+      "e": 361
+    },
+    "effects": [
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "void_dragon_366",
+    "label": "Void Dragon",
+    "emoji": "🔥",
+    "hp": {
+      "m": 6.38,
+      "e": 366
+    },
+    "effects": [
+      "sudden_weakness"
+    ]
+  },
+  {
+    "id": "supreme_beast_368",
+    "label": "Supreme Beast",
+    "emoji": "🧛",
+    "hp": {
+      "m": 5.73,
+      "e": 368
+    },
+    "effects": [
+      "reduce_repeated_damage",
+      "damage_delay"
+    ]
+  },
+  {
+    "id": "corrupt_demon_369",
+    "label": "Corrupt Demon",
+    "emoji": "🎃",
+    "hp": {
+      "m": 1.61,
+      "e": 369
+    },
+    "effects": [
+      "delayed_display"
+    ]
+  },
+  {
+    "id": "tesseract",
+    "label": "Tesseract",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 375
+    },
+    "effects": [
+      "randomize_damage"
+    ]
+  },
+  {
+    "id": "god_titan_383",
+    "label": "God Titan",
+    "emoji": "🧌",
+    "hp": {
+      "m": 2.45,
+      "e": 383
+    },
+    "effects": [
+      "reduce_damage_low_hp",
+      "random_hp_jump"
+    ]
+  },
+  {
+    "id": "void_specter_383",
+    "label": "Void Specter",
+    "emoji": "🔥",
+    "hp": {
+      "m": 3.13,
+      "e": 383
+    },
+    "effects": []
+  },
+  {
+    "id": "corrupt_dragon_385",
+    "label": "Corrupt Dragon",
+    "emoji": "🔥",
+    "hp": {
+      "m": 1.89,
+      "e": 385
+    },
+    "effects": [
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "god_destroyer_385",
+    "label": "God Destroyer",
+    "emoji": "🌑",
+    "hp": {
+      "m": 8.42,
+      "e": 385
+    },
+    "effects": [
+      "delayed_display",
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "crystal_beast_389",
+    "label": "Crystal Beast",
+    "emoji": "💥",
+    "hp": {
+      "m": 7.58,
+      "e": 389
+    },
+    "effects": [
+      "sudden_weakness",
+      "log_scale"
+    ]
+  },
+  {
+    "id": "void_emperor_393",
+    "label": "Void Emperor",
+    "emoji": "👺",
+    "hp": {
+      "m": 3.38,
+      "e": 393
+    },
+    "effects": []
+  },
+  {
+    "id": "frozen_demon_394",
+    "label": "Frozen Demon",
+    "emoji": "🧟",
+    "hp": {
+      "m": 9.37,
+      "e": 394
+    },
+    "effects": []
+  },
+  {
+    "id": "dark_demon_396",
+    "label": "Dark Demon",
+    "emoji": "🧟",
+    "hp": {
+      "m": 1.85,
+      "e": 396
+    },
+    "effects": [
+      "delayed_display"
+    ]
+  },
+  {
+    "id": "demon_king_396",
+    "label": "Demon King",
+    "emoji": "👁️",
+    "hp": {
+      "m": 7.63,
+      "e": 396
+    },
+    "effects": []
+  },
+  {
+    "id": "demon_specter_399",
+    "label": "Demon Specter",
+    "emoji": "💥",
+    "hp": {
+      "m": 6.58,
+      "e": 399
+    },
+    "effects": [
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "omega",
+    "label": "Omega",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 400
+    },
+    "effects": []
+  },
+  {
+    "id": "supreme_spirit_412",
+    "label": "Supreme Spirit",
+    "emoji": "🤖",
+    "hp": {
+      "m": 9.44,
+      "e": 412
+    },
+    "effects": []
+  },
+  {
+    "id": "supreme_lord_418",
+    "label": "Supreme Lord",
+    "emoji": "🔥",
+    "hp": {
+      "m": 4.18,
+      "e": 418
+    },
+    "effects": [
+      "min_damage_threshold"
+    ]
+  },
+  {
+    "id": "iron_specter_420",
+    "label": "Iron Specter",
+    "emoji": "🌑",
+    "hp": {
+      "m": 4.99,
+      "e": 420
+    },
+    "effects": []
+  },
+  {
+    "id": "quantum_destroyer_421",
+    "label": "Quantum Destroyer",
+    "emoji": "🎃",
+    "hp": {
+      "m": 9.83,
+      "e": 421
+    },
+    "effects": [
+      "sudden_weakness",
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "genesis",
+    "label": "Genesis",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 425
+    },
+    "effects": []
+  },
+  {
+    "id": "god_lord_425",
+    "label": "God Lord",
+    "emoji": "☠️",
+    "hp": {
+      "m": 1.92,
+      "e": 425
+    },
+    "effects": [
+      "divide_damage"
+    ]
+  },
+  {
+    "id": "iron_guardian_425",
+    "label": "Iron Guardian",
+    "emoji": "🌓",
+    "hp": {
+      "m": 8.63,
+      "e": 425
+    },
+    "effects": [
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "corrupt_emperor_426",
+    "label": "Corrupt Emperor",
+    "emoji": "🧛",
+    "hp": {
+      "m": 3.87,
+      "e": 426
+    },
+    "effects": [
+      "reduce_repeated_damage"
+    ]
+  },
+  {
+    "id": "crystal_lord_433",
+    "label": "Crystal Lord",
+    "emoji": "🎃",
+    "hp": {
+      "m": 2.33,
+      "e": 433
+    },
+    "effects": []
+  },
+  {
+    "id": "supreme_titan_435",
+    "label": "Supreme Titan",
+    "emoji": "🤖",
+    "hp": {
+      "m": 6.93,
+      "e": 435
+    },
+    "effects": [
+      "reduce_repeated_damage"
+    ]
+  },
+  {
+    "id": "cursed_destroyer_438",
+    "label": "Cursed Destroyer",
+    "emoji": "🧌",
+    "hp": {
+      "m": 8.03,
+      "e": 438
+    },
+    "effects": [
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "dark_titan_445",
+    "label": "Dark Titan",
+    "emoji": "🎃",
+    "hp": {
+      "m": 3.62,
+      "e": 445
+    },
+    "effects": [
+      "log_scale",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "infinity",
+    "label": "Infinity",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 450
+    },
+    "effects": []
+  },
+  {
+    "id": "crystal_phantom_460",
+    "label": "Crystal Phantom",
+    "emoji": "👹",
+    "hp": {
+      "m": 2.93,
+      "e": 460
+    },
+    "effects": [
+      "heal_on_small_hits"
+    ]
+  },
+  {
+    "id": "corrupt_goliath_461",
+    "label": "Corrupt Goliath",
+    "emoji": "👹",
+    "hp": {
+      "m": 6.76,
+      "e": 461
+    },
+    "effects": []
+  },
+  {
+    "id": "eternal_ruler_464",
+    "label": "Eternal Ruler",
+    "emoji": "👽",
+    "hp": {
+      "m": 5.25,
+      "e": 464
+    },
+    "effects": []
+  },
+  {
+    "id": "corrupt_serpent_468",
+    "label": "Corrupt Serpent",
+    "emoji": "☠️",
+    "hp": {
+      "m": 6.73,
+      "e": 468
+    },
+    "effects": []
+  },
+  {
+    "id": "cosmos",
+    "label": "Cosmos",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 475
+    },
+    "effects": [
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "demon_emperor_480",
+    "label": "Demon Emperor",
+    "emoji": "🌋",
+    "hp": {
+      "m": 6.71,
+      "e": 480
+    },
+    "effects": [
+      "log_scale",
+      "gain_hp_over_time"
+    ]
+  },
+  {
+    "id": "crystal_specter_485",
+    "label": "Crystal Specter",
+    "emoji": "🧛",
+    "hp": {
+      "m": 8.18,
+      "e": 485
+    },
+    "effects": [
+      "random_hp_jump",
+      "reduce_damage_low_hp"
+    ]
+  },
+  {
+    "id": "iron_destroyer_486",
+    "label": "Iron Destroyer",
+    "emoji": "👿",
+    "hp": {
+      "m": 1.71,
+      "e": 486
+    },
+    "effects": []
+  },
+  {
+    "id": "singularity_emperor_491",
+    "label": "Singularity Emperor",
+    "emoji": "👺",
+    "hp": {
+      "m": 3.17,
+      "e": 491
+    },
+    "effects": []
+  },
+  {
+    "id": "crystal_serpent_494",
+    "label": "Crystal Serpent",
+    "emoji": "👹",
+    "hp": {
+      "m": 7.88,
+      "e": 494
+    },
+    "effects": [
+      "log_scale",
+      "random_hp_jump"
+    ]
+  },
+  {
+    "id": "titan",
+    "label": "Titan",
+    "emoji": "💀",
+    "hp": {
+      "m": 1,
+      "e": 500
+    },
+    "effects": []
+  }
+]

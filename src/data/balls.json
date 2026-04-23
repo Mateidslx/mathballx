@@ -1,0 +1,1969 @@
+[
+  {
+    "id": "half",
+    "emoji": "🌗",
+    "color": "#6b7280",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "half"
+    ]
+  },
+  {
+    "id": "zero",
+    "emoji": "0️⃣",
+    "color": "#111827",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "zero"
+    ]
+  },
+  {
+    "id": "pi",
+    "emoji": "π",
+    "color": "#f59e0b",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "pi"
+    ]
+  },
+  {
+    "id": "oneplusone",
+    "emoji": "➕",
+    "color": "#3b82f6",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "oneplusone"
+    ]
+  },
+  {
+    "id": "factorial",
+    "emoji": "!",
+    "color": "#ef4444",
+    "growthType": "factorial",
+    "growthFactor": 1,
+    "abilities": [
+      "math"
+    ]
+  },
+  {
+    "id": "fibonacci",
+    "emoji": "🐚",
+    "color": "#facc15",
+    "growthType": "fibonacci",
+    "growthFactor": 1,
+    "abilities": [
+      "fibonacci"
+    ]
+  },
+  {
+    "id": "exponential",
+    "emoji": "📈",
+    "color": "#3b82f6",
+    "growthType": "exponential",
+    "growthFactor": 0.1,
+    "abilities": [
+      "math"
+    ]
+  },
+  {
+    "id": "fire",
+    "emoji": "🔥",
+    "color": "#f97316",
+    "growthType": "exponential",
+    "growthFactor": 0.05,
+    "abilities": [
+      "fire",
+      "plasma"
+    ]
+  },
+  {
+    "id": "water",
+    "emoji": "🌊",
+    "color": "#3b82f6",
+    "growthType": "linear",
+    "growthFactor": 0.15,
+    "abilities": [
+      "tidal",
+      "heal"
+    ]
+  },
+  {
+    "id": "earth",
+    "emoji": "🪨",
+    "color": "#8b5a2b",
+    "growthType": "power",
+    "growthFactor": 2.5,
+    "abilities": [
+      "gravity",
+      "heavy"
+    ]
+  },
+  {
+    "id": "wind",
+    "emoji": "🌪️",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "tornado",
+      "wind"
+    ]
+  },
+  {
+    "id": "electric",
+    "emoji": "⚡",
+    "color": "#facc15",
+    "growthType": "power",
+    "growthFactor": 1.6,
+    "abilities": [
+      "electric",
+      "chain"
+    ]
+  },
+  {
+    "id": "ice",
+    "emoji": "❄️",
+    "color": "#7dd3fc",
+    "growthType": "linear",
+    "growthFactor": 0.15,
+    "abilities": [
+      "ice",
+      "freeze"
+    ]
+  },
+  {
+    "id": "light",
+    "emoji": "✨",
+    "color": "#fef08a",
+    "growthType": "exponential",
+    "growthFactor": 0.03,
+    "abilities": [
+      "holy",
+      "laser"
+    ]
+  },
+  {
+    "id": "dark",
+    "emoji": "🌑",
+    "color": "#1f2937",
+    "growthType": "power",
+    "growthFactor": 3,
+    "abilities": [
+      "void",
+      "blackhole"
+    ]
+  },
+  {
+    "id": "poison",
+    "emoji": "☣️",
+    "color": "#84cc16",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "poison",
+      "parasite"
+    ]
+  },
+  {
+    "id": "metal",
+    "emoji": "⚙️",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "spike",
+      "fracture"
+    ]
+  },
+  {
+    "id": "blood",
+    "emoji": "🩸",
+    "color": "#dc2626",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "vampire",
+      "curse"
+    ]
+  },
+  {
+    "id": "cosmic",
+    "emoji": "🌌",
+    "color": "#6366f1",
+    "growthType": "exponential",
+    "growthFactor": 0.04,
+    "abilities": [
+      "quantum",
+      "meteor"
+    ]
+  },
+  {
+    "id": "slime",
+    "emoji": "🤢",
+    "color": "#22c55e",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "slime",
+      "bounce"
+    ]
+  },
+  {
+    "id": "magma",
+    "emoji": "🌋",
+    "color": "#ef4444",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "magma",
+      "fire"
+    ]
+  },
+  {
+    "id": "tesla",
+    "emoji": "🏮",
+    "color": "#fbbf24",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "tesla",
+      "electric"
+    ]
+  },
+  {
+    "id": "chrono",
+    "emoji": "⏳",
+    "color": "#a8a29e",
+    "growthType": "linear",
+    "growthFactor": 0.2,
+    "abilities": [
+      "chrono",
+      "speed"
+    ]
+  },
+  {
+    "id": "prism",
+    "emoji": "💎",
+    "color": "#f472b6",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "prism",
+      "light"
+    ]
+  },
+  {
+    "id": "orbit",
+    "emoji": "🛰️",
+    "color": "#475569",
+    "growthType": "power",
+    "growthFactor": 1.4,
+    "abilities": [
+      "orbit",
+      "control"
+    ]
+  },
+  {
+    "id": "glitch",
+    "emoji": "👾",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1,
+    "abilities": [
+      "glitch",
+      "portal"
+    ]
+  },
+  {
+    "id": "magma_dragon",
+    "emoji": "🐉",
+    "color": "#ef4444",
+    "growthType": "exponential",
+    "growthFactor": 0.05,
+    "abilities": [
+      "magma",
+      "fire"
+    ]
+  },
+  {
+    "id": "ice_ghost",
+    "emoji": "👻",
+    "color": "#e2e8f0",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "ice",
+      "echo"
+    ]
+  },
+  {
+    "id": "cosmic_ice",
+    "emoji": "🌌❄️",
+    "color": "#6366f1",
+    "growthType": "exponential",
+    "growthFactor": 0.15,
+    "abilities": [
+      "quantum",
+      "ice"
+    ]
+  },
+  {
+    "id": "prism_water",
+    "emoji": "💎🌊",
+    "color": "#f472b6",
+    "growthType": "power",
+    "growthFactor": 0.15,
+    "abilities": [
+      "prism",
+      "tidal"
+    ]
+  },
+  {
+    "id": "blood_chrono",
+    "emoji": "🩸⏳",
+    "color": "#dc2626",
+    "growthType": "power",
+    "growthFactor": 0.2,
+    "abilities": [
+      "vampire",
+      "chrono"
+    ]
+  },
+  {
+    "id": "electric_bomb",
+    "emoji": "💣",
+    "color": "#374151",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "electric",
+      "bomb"
+    ]
+  },
+  {
+    "id": "prism_glitch",
+    "emoji": "💎👾",
+    "color": "#f472b6",
+    "growthType": "power",
+    "growthFactor": 1,
+    "abilities": [
+      "prism",
+      "glitch"
+    ]
+  },
+  {
+    "id": "cosmic_sniper",
+    "emoji": "🌌",
+    "color": "#6366f1",
+    "growthType": "exponential",
+    "growthFactor": 0.07,
+    "abilities": [
+      "quantum",
+      "sniper"
+    ]
+  },
+  {
+    "id": "metal_bomb",
+    "emoji": "💣",
+    "color": "#374151",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "spike",
+      "bomb"
+    ]
+  },
+  {
+    "id": "cosmic_ninja",
+    "emoji": "🌌",
+    "color": "#6366f1",
+    "growthType": "exponential",
+    "growthFactor": 0.07,
+    "abilities": [
+      "quantum",
+      "split"
+    ]
+  },
+  {
+    "id": "wind_sniper",
+    "emoji": "🌪️",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 2.2,
+    "abilities": [
+      "tornado",
+      "sniper"
+    ]
+  },
+  {
+    "id": "orbit_ghost",
+    "emoji": "👻",
+    "color": "#e2e8f0",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "orbit",
+      "echo"
+    ]
+  },
+  {
+    "id": "light_glitch",
+    "emoji": "✨👾",
+    "color": "#fef08a",
+    "growthType": "exponential",
+    "growthFactor": 1,
+    "abilities": [
+      "holy",
+      "glitch"
+    ]
+  },
+  {
+    "id": "glitch_slime",
+    "emoji": "👾🤢",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1.5,
+    "abilities": [
+      "glitch",
+      "slime"
+    ]
+  },
+  {
+    "id": "poison_alien",
+    "emoji": "👽",
+    "color": "#4ade80",
+    "growthType": "exponential",
+    "growthFactor": 0.03,
+    "abilities": [
+      "poison",
+      "quantum"
+    ]
+  },
+  {
+    "id": "earth_magma",
+    "emoji": "🪨🌋",
+    "color": "#8b5a2b",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "gravity",
+      "magma"
+    ]
+  },
+  {
+    "id": "chrono_magma",
+    "emoji": "⏳🌋",
+    "color": "#a8a29e",
+    "growthType": "linear",
+    "growthFactor": 1.8,
+    "abilities": [
+      "chrono",
+      "magma"
+    ]
+  },
+  {
+    "id": "ice_fire",
+    "emoji": "❄️🔥",
+    "color": "#7dd3fc",
+    "growthType": "linear",
+    "growthFactor": 0.05,
+    "abilities": [
+      "ice",
+      "fire"
+    ]
+  },
+  {
+    "id": "fire_cosmic",
+    "emoji": "🔥🌌",
+    "color": "#f97316",
+    "growthType": "exponential",
+    "growthFactor": 0.04,
+    "abilities": [
+      "fire",
+      "quantum"
+    ]
+  },
+  {
+    "id": "metal_sniper",
+    "emoji": "🎯",
+    "color": "#ef4444",
+    "growthType": "power",
+    "growthFactor": 1.2,
+    "abilities": [
+      "spike",
+      "sniper"
+    ]
+  },
+  {
+    "id": "wind_ninja",
+    "emoji": "🌪️",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 2.2,
+    "abilities": [
+      "tornado",
+      "split"
+    ]
+  },
+  {
+    "id": "earth_chrono",
+    "emoji": "🪨⏳",
+    "color": "#8b5a2b",
+    "growthType": "power",
+    "growthFactor": 0.2,
+    "abilities": [
+      "gravity",
+      "chrono"
+    ]
+  },
+  {
+    "id": "chrono_metal",
+    "emoji": "⏳⚙️",
+    "color": "#a8a29e",
+    "growthType": "linear",
+    "growthFactor": 2,
+    "abilities": [
+      "chrono",
+      "spike"
+    ]
+  },
+  {
+    "id": "blood_robot",
+    "emoji": "🤖",
+    "color": "#94a3b8",
+    "growthType": "linear",
+    "growthFactor": 0.3,
+    "abilities": [
+      "vampire",
+      "laser"
+    ]
+  },
+  {
+    "id": "dark_luck",
+    "emoji": "🌑",
+    "color": "#1f2937",
+    "growthType": "exponential",
+    "growthFactor": 0.08,
+    "abilities": [
+      "void",
+      "lucky"
+    ]
+  },
+  {
+    "id": "chrono_ghost",
+    "emoji": "👻",
+    "color": "#e2e8f0",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "chrono",
+      "echo"
+    ]
+  },
+  {
+    "id": "wind_water",
+    "emoji": "🌪️🌊",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 0.15,
+    "abilities": [
+      "tornado",
+      "tidal"
+    ]
+  },
+  {
+    "id": "dark_light",
+    "emoji": "🌑✨",
+    "color": "#1f2937",
+    "growthType": "power",
+    "growthFactor": 0.03,
+    "abilities": [
+      "void",
+      "holy"
+    ]
+  },
+  {
+    "id": "poison_water",
+    "emoji": "☣️🌊",
+    "color": "#84cc16",
+    "growthType": "linear",
+    "growthFactor": 0.15,
+    "abilities": [
+      "poison",
+      "tidal"
+    ]
+  },
+  {
+    "id": "water_fire",
+    "emoji": "🌊🔥",
+    "color": "#3b82f6",
+    "growthType": "linear",
+    "growthFactor": 0.05,
+    "abilities": [
+      "tidal",
+      "fire"
+    ]
+  },
+  {
+    "id": "chrono_robot",
+    "emoji": "🤖",
+    "color": "#94a3b8",
+    "growthType": "linear",
+    "growthFactor": 0.3,
+    "abilities": [
+      "chrono",
+      "laser"
+    ]
+  },
+  {
+    "id": "blood_ice",
+    "emoji": "🩸❄️",
+    "color": "#dc2626",
+    "growthType": "power",
+    "growthFactor": 0.15,
+    "abilities": [
+      "vampire",
+      "ice"
+    ]
+  },
+  {
+    "id": "orbit_madness",
+    "emoji": "🛰️",
+    "color": "#475569",
+    "growthType": "power",
+    "growthFactor": 1.7,
+    "abilities": [
+      "orbit",
+      "chaos"
+    ]
+  },
+  {
+    "id": "orbit_metal",
+    "emoji": "🛰️⚙️",
+    "color": "#475569",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "orbit",
+      "spike"
+    ]
+  },
+  {
+    "id": "dark_madness",
+    "emoji": "🌑",
+    "color": "#1f2937",
+    "growthType": "exponential",
+    "growthFactor": 0.08,
+    "abilities": [
+      "void",
+      "chaos"
+    ]
+  },
+  {
+    "id": "metal_slime",
+    "emoji": "⚙️🤢",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "spike",
+      "slime"
+    ]
+  },
+  {
+    "id": "ice_madness",
+    "emoji": "❄️",
+    "color": "#7dd3fc",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "ice",
+      "chaos"
+    ]
+  },
+  {
+    "id": "magma_bomb",
+    "emoji": "🌋",
+    "color": "#ef4444",
+    "growthType": "power",
+    "growthFactor": 2.2,
+    "abilities": [
+      "magma",
+      "bomb"
+    ]
+  },
+  {
+    "id": "blood_dragon",
+    "emoji": "🩸",
+    "color": "#dc2626",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "vampire",
+      "fire"
+    ]
+  },
+  {
+    "id": "cosmic_bomb",
+    "emoji": "💣",
+    "color": "#374151",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "quantum",
+      "bomb"
+    ]
+  },
+  {
+    "id": "tesla_ninja",
+    "emoji": "🏮",
+    "color": "#fbbf24",
+    "growthType": "power",
+    "growthFactor": 2.5,
+    "abilities": [
+      "tesla",
+      "split"
+    ]
+  },
+  {
+    "id": "ice_light",
+    "emoji": "❄️✨",
+    "color": "#7dd3fc",
+    "growthType": "linear",
+    "growthFactor": 0.03,
+    "abilities": [
+      "ice",
+      "holy"
+    ]
+  },
+  {
+    "id": "ice_robot",
+    "emoji": "🤖",
+    "color": "#94a3b8",
+    "growthType": "linear",
+    "growthFactor": 0.3,
+    "abilities": [
+      "ice",
+      "laser"
+    ]
+  },
+  {
+    "id": "orbit_luck",
+    "emoji": "🍀",
+    "color": "#22c55e",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "orbit",
+      "lucky"
+    ]
+  },
+  {
+    "id": "slime_bomb",
+    "emoji": "💣",
+    "color": "#374151",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "slime",
+      "bomb"
+    ]
+  },
+  {
+    "id": "magma_cosmic",
+    "emoji": "🌋🌌",
+    "color": "#ef4444",
+    "growthType": "power",
+    "growthFactor": 0.04,
+    "abilities": [
+      "magma",
+      "quantum"
+    ]
+  },
+  {
+    "id": "water_madness",
+    "emoji": "🎭",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1,
+    "abilities": [
+      "tidal",
+      "chaos"
+    ]
+  },
+  {
+    "id": "water_poison",
+    "emoji": "🌊☣️",
+    "color": "#3b82f6",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "tidal",
+      "poison"
+    ]
+  },
+  {
+    "id": "earth_madness",
+    "emoji": "🎭",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1,
+    "abilities": [
+      "gravity",
+      "chaos"
+    ]
+  },
+  {
+    "id": "magma_robot",
+    "emoji": "🌋",
+    "color": "#ef4444",
+    "growthType": "power",
+    "growthFactor": 2.2,
+    "abilities": [
+      "magma",
+      "laser"
+    ]
+  },
+  {
+    "id": "glitch_blood",
+    "emoji": "👾🩸",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1.5,
+    "abilities": [
+      "glitch",
+      "vampire"
+    ]
+  },
+  {
+    "id": "tesla_glitch",
+    "emoji": "🏮👾",
+    "color": "#fbbf24",
+    "growthType": "power",
+    "growthFactor": 1,
+    "abilities": [
+      "tesla",
+      "glitch"
+    ]
+  },
+  {
+    "id": "prism_sniper",
+    "emoji": "💎",
+    "color": "#f472b6",
+    "growthType": "power",
+    "growthFactor": 1.9,
+    "abilities": [
+      "prism",
+      "sniper"
+    ]
+  },
+  {
+    "id": "metal_water",
+    "emoji": "⚙️🌊",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 0.15,
+    "abilities": [
+      "spike",
+      "tidal"
+    ]
+  },
+  {
+    "id": "light_robot",
+    "emoji": "🤖",
+    "color": "#94a3b8",
+    "growthType": "linear",
+    "growthFactor": 0.3,
+    "abilities": [
+      "holy",
+      "laser"
+    ]
+  },
+  {
+    "id": "dark_electric",
+    "emoji": "🌑⚡",
+    "color": "#1f2937",
+    "growthType": "power",
+    "growthFactor": 1.6,
+    "abilities": [
+      "void",
+      "electric"
+    ]
+  },
+  {
+    "id": "magma_poison",
+    "emoji": "🌋☣️",
+    "color": "#ef4444",
+    "growthType": "power",
+    "growthFactor": 0.1,
+    "abilities": [
+      "magma",
+      "poison"
+    ]
+  },
+  {
+    "id": "orbit_ninja",
+    "emoji": "🛰️",
+    "color": "#475569",
+    "growthType": "power",
+    "growthFactor": 1.7,
+    "abilities": [
+      "orbit",
+      "split"
+    ]
+  },
+  {
+    "id": "ice_sniper",
+    "emoji": "❄️",
+    "color": "#7dd3fc",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "ice",
+      "sniper"
+    ]
+  },
+  {
+    "id": "metal_dragon",
+    "emoji": "⚙️",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 2.5,
+    "abilities": [
+      "spike",
+      "fire"
+    ]
+  },
+  {
+    "id": "fire_electric",
+    "emoji": "🔥",
+    "color": "#f97316",
+    "growthType": "exponential",
+    "growthFactor": 1.6,
+    "abilities": [
+      "fire",
+      "electric"
+    ]
+  },
+  {
+    "id": "glitch_bomb",
+    "emoji": "💣",
+    "color": "#374151",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "glitch",
+      "bomb"
+    ]
+  },
+  {
+    "id": "metal_ghost",
+    "emoji": "👻",
+    "color": "#e2e8f0",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "spike",
+      "echo"
+    ]
+  },
+  {
+    "id": "dark_ninja",
+    "emoji": "🥷",
+    "color": "#111827",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "void",
+      "split"
+    ]
+  },
+  {
+    "id": "fire_ninja",
+    "emoji": "🥷",
+    "color": "#111827",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "fire",
+      "split"
+    ]
+  },
+  {
+    "id": "poison_sniper",
+    "emoji": "☣️",
+    "color": "#84cc16",
+    "growthType": "linear",
+    "growthFactor": 0.2,
+    "abilities": [
+      "poison",
+      "sniper"
+    ]
+  },
+  {
+    "id": "electric_ghost",
+    "emoji": "⚡",
+    "color": "#facc15",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "electric",
+      "echo"
+    ]
+  },
+  {
+    "id": "glitch_light",
+    "emoji": "👾✨",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 0.03,
+    "abilities": [
+      "glitch",
+      "holy"
+    ]
+  },
+  {
+    "id": "chrono_sniper",
+    "emoji": "🎯",
+    "color": "#ef4444",
+    "growthType": "power",
+    "growthFactor": 1.2,
+    "abilities": [
+      "chrono",
+      "sniper"
+    ]
+  },
+  {
+    "id": "poison_ninja",
+    "emoji": "☣️",
+    "color": "#84cc16",
+    "growthType": "linear",
+    "growthFactor": 0.2,
+    "abilities": [
+      "poison",
+      "split"
+    ]
+  },
+  {
+    "id": "poison_tesla",
+    "emoji": "☣️🏮",
+    "color": "#84cc16",
+    "growthType": "linear",
+    "growthFactor": 2,
+    "abilities": [
+      "poison",
+      "tesla"
+    ]
+  },
+  {
+    "id": "poison_ice",
+    "emoji": "☣️❄️",
+    "color": "#84cc16",
+    "growthType": "linear",
+    "growthFactor": 0.15,
+    "abilities": [
+      "poison",
+      "ice"
+    ]
+  },
+  {
+    "id": "dark_bomb",
+    "emoji": "🌑",
+    "color": "#1f2937",
+    "growthType": "exponential",
+    "growthFactor": 0.08,
+    "abilities": [
+      "void",
+      "bomb"
+    ]
+  },
+  {
+    "id": "chrono_ninja",
+    "emoji": "⏳",
+    "color": "#a8a29e",
+    "growthType": "linear",
+    "growthFactor": 0.4,
+    "abilities": [
+      "chrono",
+      "split"
+    ]
+  },
+  {
+    "id": "cosmic_wizard",
+    "emoji": "🧙",
+    "color": "#a855f7",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "quantum",
+      "magic"
+    ]
+  },
+  {
+    "id": "blood_metal",
+    "emoji": "🩸⚙️",
+    "color": "#dc2626",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "vampire",
+      "spike"
+    ]
+  },
+  {
+    "id": "water_metal",
+    "emoji": "🌊⚙️",
+    "color": "#3b82f6",
+    "growthType": "linear",
+    "growthFactor": 2,
+    "abilities": [
+      "tidal",
+      "spike"
+    ]
+  },
+  {
+    "id": "dark_sniper",
+    "emoji": "🎯",
+    "color": "#ef4444",
+    "growthType": "power",
+    "growthFactor": 1.2,
+    "abilities": [
+      "void",
+      "sniper"
+    ]
+  },
+  {
+    "id": "water_ghost",
+    "emoji": "🌊",
+    "color": "#3b82f6",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "tidal",
+      "echo"
+    ]
+  },
+  {
+    "id": "cosmic_magma",
+    "emoji": "🌌🌋",
+    "color": "#6366f1",
+    "growthType": "exponential",
+    "growthFactor": 1.8,
+    "abilities": [
+      "quantum",
+      "magma"
+    ]
+  },
+  {
+    "id": "blood_madness",
+    "emoji": "🩸",
+    "color": "#dc2626",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "vampire",
+      "chaos"
+    ]
+  },
+  {
+    "id": "glitch_earth",
+    "emoji": "👾🪨",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 2.5,
+    "abilities": [
+      "glitch",
+      "gravity"
+    ]
+  },
+  {
+    "id": "water_ninja",
+    "emoji": "🥷",
+    "color": "#111827",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "tidal",
+      "split"
+    ]
+  },
+  {
+    "id": "magma_ghost",
+    "emoji": "👻",
+    "color": "#e2e8f0",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "magma",
+      "echo"
+    ]
+  },
+  {
+    "id": "metal_tesla",
+    "emoji": "⚙️🏮",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "spike",
+      "tesla"
+    ]
+  },
+  {
+    "id": "earth_robot",
+    "emoji": "🤖",
+    "color": "#94a3b8",
+    "growthType": "linear",
+    "growthFactor": 0.3,
+    "abilities": [
+      "gravity",
+      "laser"
+    ]
+  },
+  {
+    "id": "prism_orbit",
+    "emoji": "💎🛰️",
+    "color": "#f472b6",
+    "growthType": "power",
+    "growthFactor": 1.4,
+    "abilities": [
+      "prism",
+      "orbit"
+    ]
+  },
+  {
+    "id": "poison_ghost",
+    "emoji": "☣️",
+    "color": "#84cc16",
+    "growthType": "linear",
+    "growthFactor": 0.2,
+    "abilities": [
+      "poison",
+      "echo"
+    ]
+  },
+  {
+    "id": "water_sniper",
+    "emoji": "🌊",
+    "color": "#3b82f6",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "tidal",
+      "sniper"
+    ]
+  },
+  {
+    "id": "slime_luck",
+    "emoji": "🤢",
+    "color": "#22c55e",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "slime",
+      "lucky"
+    ]
+  },
+  {
+    "id": "tesla_luck",
+    "emoji": "🍀",
+    "color": "#22c55e",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "tesla",
+      "lucky"
+    ]
+  },
+  {
+    "id": "wind_dark",
+    "emoji": "🌪️🌑",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 3,
+    "abilities": [
+      "tornado",
+      "void"
+    ]
+  },
+  {
+    "id": "water_wizard",
+    "emoji": "🧙",
+    "color": "#a855f7",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "tidal",
+      "magic"
+    ]
+  },
+  {
+    "id": "blood_bomb",
+    "emoji": "💣",
+    "color": "#374151",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "vampire",
+      "bomb"
+    ]
+  },
+  {
+    "id": "chrono_wizard",
+    "emoji": "⏳",
+    "color": "#a8a29e",
+    "growthType": "linear",
+    "growthFactor": 0.4,
+    "abilities": [
+      "chrono",
+      "magic"
+    ]
+  },
+  {
+    "id": "earth_luck",
+    "emoji": "🍀",
+    "color": "#22c55e",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "gravity",
+      "lucky"
+    ]
+  },
+  {
+    "id": "light_wind",
+    "emoji": "✨🌪️",
+    "color": "#fef08a",
+    "growthType": "exponential",
+    "growthFactor": 1.8,
+    "abilities": [
+      "holy",
+      "tornado"
+    ]
+  },
+  {
+    "id": "light_poison",
+    "emoji": "✨☣️",
+    "color": "#fef08a",
+    "growthType": "exponential",
+    "growthFactor": 0.1,
+    "abilities": [
+      "holy",
+      "poison"
+    ]
+  },
+  {
+    "id": "blood_light",
+    "emoji": "🩸✨",
+    "color": "#dc2626",
+    "growthType": "power",
+    "growthFactor": 0.03,
+    "abilities": [
+      "vampire",
+      "holy"
+    ]
+  },
+  {
+    "id": "light_alien",
+    "emoji": "✨",
+    "color": "#fef08a",
+    "growthType": "exponential",
+    "growthFactor": 0.06,
+    "abilities": [
+      "holy",
+      "quantum"
+    ]
+  },
+  {
+    "id": "slime_wizard",
+    "emoji": "🧙",
+    "color": "#a855f7",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "slime",
+      "magic"
+    ]
+  },
+  {
+    "id": "blood_electric",
+    "emoji": "🩸⚡",
+    "color": "#dc2626",
+    "growthType": "power",
+    "growthFactor": 1.6,
+    "abilities": [
+      "vampire",
+      "electric"
+    ]
+  },
+  {
+    "id": "tesla_robot",
+    "emoji": "🤖",
+    "color": "#94a3b8",
+    "growthType": "linear",
+    "growthFactor": 0.3,
+    "abilities": [
+      "tesla",
+      "laser"
+    ]
+  },
+  {
+    "id": "light_bomb",
+    "emoji": "✨",
+    "color": "#fef08a",
+    "growthType": "exponential",
+    "growthFactor": 0.06,
+    "abilities": [
+      "holy",
+      "bomb"
+    ]
+  },
+  {
+    "id": "orbit_wind",
+    "emoji": "🛰️🌪️",
+    "color": "#475569",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "orbit",
+      "tornado"
+    ]
+  },
+  {
+    "id": "electric_metal",
+    "emoji": "⚡⚙️",
+    "color": "#facc15",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "electric",
+      "spike"
+    ]
+  },
+  {
+    "id": "chrono_prism",
+    "emoji": "⏳💎",
+    "color": "#a8a29e",
+    "growthType": "linear",
+    "growthFactor": 1.5,
+    "abilities": [
+      "chrono",
+      "prism"
+    ]
+  },
+  {
+    "id": "slime_robot",
+    "emoji": "🤢",
+    "color": "#22c55e",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "slime",
+      "laser"
+    ]
+  },
+  {
+    "id": "magma_ninja",
+    "emoji": "🥷",
+    "color": "#111827",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "magma",
+      "split"
+    ]
+  },
+  {
+    "id": "light_prism",
+    "emoji": "✨💎",
+    "color": "#fef08a",
+    "growthType": "exponential",
+    "growthFactor": 1.5,
+    "abilities": [
+      "holy",
+      "prism"
+    ]
+  },
+  {
+    "id": "dark_robot",
+    "emoji": "🌑",
+    "color": "#1f2937",
+    "growthType": "exponential",
+    "growthFactor": 0.08,
+    "abilities": [
+      "void",
+      "laser"
+    ]
+  },
+  {
+    "id": "electric_poison",
+    "emoji": "⚡",
+    "color": "#facc15",
+    "growthType": "power",
+    "growthFactor": 0.1,
+    "abilities": [
+      "electric",
+      "poison"
+    ]
+  },
+  {
+    "id": "metal_madness",
+    "emoji": "🎭",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1,
+    "abilities": [
+      "spike",
+      "chaos"
+    ]
+  },
+  {
+    "id": "glitch_ninja",
+    "emoji": "👾",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1.5,
+    "abilities": [
+      "glitch",
+      "split"
+    ]
+  },
+  {
+    "id": "water_robot",
+    "emoji": "🤖",
+    "color": "#94a3b8",
+    "growthType": "linear",
+    "growthFactor": 0.3,
+    "abilities": [
+      "tidal",
+      "laser"
+    ]
+  },
+  {
+    "id": "chrono_glitch",
+    "emoji": "⏳",
+    "color": "#a8a29e",
+    "growthType": "linear",
+    "growthFactor": 1,
+    "abilities": [
+      "chrono",
+      "glitch"
+    ]
+  },
+  {
+    "id": "poison_robot",
+    "emoji": "🤖",
+    "color": "#94a3b8",
+    "growthType": "linear",
+    "growthFactor": 0.3,
+    "abilities": [
+      "poison",
+      "laser"
+    ]
+  },
+  {
+    "id": "cosmic_dragon",
+    "emoji": "🌌",
+    "color": "#6366f1",
+    "growthType": "exponential",
+    "growthFactor": 0.07,
+    "abilities": [
+      "quantum",
+      "fire"
+    ]
+  },
+  {
+    "id": "tesla_alien",
+    "emoji": "👽",
+    "color": "#4ade80",
+    "growthType": "exponential",
+    "growthFactor": 0.03,
+    "abilities": [
+      "tesla",
+      "quantum"
+    ]
+  },
+  {
+    "id": "cosmic_orbit",
+    "emoji": "🌌",
+    "color": "#6366f1",
+    "growthType": "exponential",
+    "growthFactor": 1.4,
+    "abilities": [
+      "quantum",
+      "orbit"
+    ]
+  },
+  {
+    "id": "chrono_poison",
+    "emoji": "⏳☣️",
+    "color": "#a8a29e",
+    "growthType": "linear",
+    "growthFactor": 0.1,
+    "abilities": [
+      "chrono",
+      "poison"
+    ]
+  },
+  {
+    "id": "tesla_bomb",
+    "emoji": "🏮",
+    "color": "#fbbf24",
+    "growthType": "power",
+    "growthFactor": 2.5,
+    "abilities": [
+      "tesla",
+      "bomb"
+    ]
+  },
+  {
+    "id": "poison_dragon",
+    "emoji": "🐉",
+    "color": "#ef4444",
+    "growthType": "exponential",
+    "growthFactor": 0.05,
+    "abilities": [
+      "poison",
+      "fire"
+    ]
+  },
+  {
+    "id": "electric_madness",
+    "emoji": "🎭",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1,
+    "abilities": [
+      "electric",
+      "chaos"
+    ]
+  },
+  {
+    "id": "ice_prism",
+    "emoji": "❄️💎",
+    "color": "#7dd3fc",
+    "growthType": "linear",
+    "growthFactor": 1.5,
+    "abilities": [
+      "ice",
+      "prism"
+    ]
+  },
+  {
+    "id": "slime_cosmic",
+    "emoji": "🤢🌌",
+    "color": "#22c55e",
+    "growthType": "power",
+    "growthFactor": 0.04,
+    "abilities": [
+      "slime",
+      "quantum"
+    ]
+  },
+  {
+    "id": "magma_madness",
+    "emoji": "🌋",
+    "color": "#ef4444",
+    "growthType": "power",
+    "growthFactor": 2.2,
+    "abilities": [
+      "magma",
+      "chaos"
+    ]
+  },
+  {
+    "id": "orbit_chrono",
+    "emoji": "🛰️⏳",
+    "color": "#475569",
+    "growthType": "power",
+    "growthFactor": 0.2,
+    "abilities": [
+      "orbit",
+      "chrono"
+    ]
+  },
+  {
+    "id": "glitch_madness",
+    "emoji": "👾",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1.5,
+    "abilities": [
+      "glitch",
+      "chaos"
+    ]
+  },
+  {
+    "id": "water_light",
+    "emoji": "🌊",
+    "color": "#3b82f6",
+    "growthType": "linear",
+    "growthFactor": 0.03,
+    "abilities": [
+      "tidal",
+      "holy"
+    ]
+  },
+  {
+    "id": "water_alien",
+    "emoji": "🌊",
+    "color": "#3b82f6",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "tidal",
+      "quantum"
+    ]
+  },
+  {
+    "id": "wind_ice",
+    "emoji": "🌪️",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 0.15,
+    "abilities": [
+      "tornado",
+      "ice"
+    ]
+  },
+  {
+    "id": "blood_ghost",
+    "emoji": "🩸",
+    "color": "#dc2626",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "vampire",
+      "echo"
+    ]
+  },
+  {
+    "id": "slime_orbit",
+    "emoji": "🤢",
+    "color": "#22c55e",
+    "growthType": "power",
+    "growthFactor": 1.4,
+    "abilities": [
+      "slime",
+      "orbit"
+    ]
+  },
+  {
+    "id": "ice_luck",
+    "emoji": "❄️",
+    "color": "#7dd3fc",
+    "growthType": "power",
+    "growthFactor": 1.5,
+    "abilities": [
+      "ice",
+      "lucky"
+    ]
+  },
+  {
+    "id": "tesla_wind",
+    "emoji": "🏮",
+    "color": "#fbbf24",
+    "growthType": "power",
+    "growthFactor": 1.8,
+    "abilities": [
+      "tesla",
+      "tornado"
+    ]
+  },
+  {
+    "id": "slime_dragon",
+    "emoji": "🤢",
+    "color": "#22c55e",
+    "growthType": "power",
+    "growthFactor": 2,
+    "abilities": [
+      "slime",
+      "fire"
+    ]
+  },
+  {
+    "id": "tesla_madness",
+    "emoji": "🎭",
+    "color": "#d946ef",
+    "growthType": "factorial",
+    "growthFactor": 1,
+    "abilities": [
+      "tesla",
+      "chaos"
+    ]
+  },
+  {
+    "id": "metal_electric",
+    "emoji": "⚙️",
+    "color": "#9ca3af",
+    "growthType": "power",
+    "growthFactor": 1.6,
+    "abilities": [
+      "spike",
+      "electric"
+    ]
+  },
+  {
+    "id": "mirror",
+    "emoji": "🪞",
+    "color": "#e2e8f0",
+    "growthType": "linear",
+    "growthFactor": 1.0,
+    "abilities": ["mirror_reflect"]
+  },
+  {
+    "id": "entropy",
+    "emoji": "⏳",
+    "color": "#7c3aed",
+    "growthType": "entropy",
+    "growthFactor": 1.0,
+    "abilities": ["entropy_decay"]
+  },
+  {
+    "id": "resonance",
+    "emoji": "🎵",
+    "color": "#f0abfc",
+    "growthType": "linear",
+    "growthFactor": 1.0,
+    "abilities": ["resonance_timing"]
+  },
+  {
+    "id": "parasite_v2",
+    "emoji": "🦠",
+    "color": "#65a30d",
+    "growthType": "power",
+    "growthFactor": 1.2,
+    "abilities": ["parasite_attach"]
+  },
+  {
+    "id": "roulette",
+    "emoji": "🎰",
+    "color": "#dc2626",
+    "growthType": "linear",
+    "growthFactor": 1.0,
+    "abilities": ["roulette_spin"]
+  },
+  {
+    "id": "singularity",
+    "emoji": "🕳️",
+    "color": "#000000",
+    "growthType": "singularity",
+    "growthFactor": 1.0,
+    "abilities": ["blackhole"]
+  },
+  {
+    "id": "recursive",
+    "emoji": "🔁",
+    "color": "#06b6d4",
+    "growthType": "factorial",
+    "growthFactor": 0.5,
+    "abilities": ["recursive_chain"]
+  },
+  {
+    "id": "antimatter",
+    "emoji": "⚛️",
+    "color": "#6366f1",
+    "growthType": "exponential",
+    "growthFactor": 1.5,
+    "abilities": ["antimatter_annihilate"]
+  },
+  {
+    "id": "tide",
+    "emoji": "🌊",
+    "color": "#0ea5e9",
+    "growthType": "sine_oscillate",
+    "growthFactor": 1.0,
+    "abilities": ["water"]
+  },
+  {
+    "id": "debt",
+    "emoji": "💳",
+    "color": "#b91c1c",
+    "growthType": "debt",
+    "growthFactor": 1.0,
+    "abilities": ["gold"]
+  },
+  {
+    "id": "echo_v2",
+    "emoji": "👻",
+    "color": "#a78bfa",
+    "growthType": "power",
+    "growthFactor": 1.1,
+    "abilities": ["echo_delay"]
+  },
+  {
+    "id": "lottery",
+    "emoji": "🎟️",
+    "color": "#f59e0b",
+    "growthType": "lucky",
+    "growthFactor": 1.0,
+    "abilities": ["lucky"]
+  },
+  {
+    "id": "orbital",
+    "name": "Orbital",
+    "emoji": "💫",
+    "color": "#60a5fa",
+    "growthType": "linear",
+    "growthFactor": 1.0,
+    "abilities": ["orbital_rings"]
+  },
+  {
+    "id": "spider",
+    "name": "Spider",
+    "emoji": "🕷️",
+    "color": "#f8fafc",
+    "growthType": "linear",
+    "growthFactor": 1.0,
+    "abilities": ["arachnid_lattice"]
+  },
+  {
+    "id": "prism",
+    "name": "Prism",
+    "emoji": "🌈",
+    "color": "#fdf4ff",
+    "growthType": "linear",
+    "growthFactor": 1.0,
+    "abilities": ["prism_refraction"]
+  },
+  {
+    "id": "viral",
+    "name": "Viral",
+    "emoji": "🧬",
+    "color": "#4ade80",
+    "growthType": "linear",
+    "growthFactor": 1.0,
+    "abilities": ["viral_contagion"]
+  },
+  {
+    "id": "echo",
+    "name": "Echo",
+    "emoji": "⏳",
+    "color": "#a5b4fc",
+    "growthType": "linear",
+    "growthFactor": 1.0,
+    "abilities": ["echo_chronos"]
+  },
+  {
+    "id": "void",
+    "name": "Void",
+    "emoji": "🕳️",
+    "color": "#020617",
+    "growthType": "linear",
+    "growthFactor": 1.0,
+    "abilities": ["void_singularity"]
+  },
+  {
+    "id": "sync",
+    "name": "Sync",
+    "emoji": "🎹",
+    "color": "#f472b6",
+    "growthType": "lucky",
+    "growthFactor": 1.0,
+    "abilities": ["sync_beat"]
+  }
+]

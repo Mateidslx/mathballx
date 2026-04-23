@@ -1,0 +1,121 @@
+[
+    {
+        "id": "log_vs_10_12",
+        "labelAttacker": "LOG",
+        "labelBoss": "LOG",
+        "ballType": "log",
+        "ballColor": "#d946ef",
+        "ballOutline": "#8b008b",
+        "bossHP": {
+            "m": 1.0,
+            "e": 12
+        },
+        "ballVx": 5.2,
+        "ballVy": 3.8,
+        "duration": 60,
+        "startDamage": 1,
+        "difficulty": "Easy"
+    },
+    {
+        "id": "pi_vs_10_10",
+        "labelAttacker": "π",
+        "labelBoss": "π",
+        "ballType": "root",
+        "ballColor": "#06b6d4",
+        "ballOutline": "#0369a1",
+        "bossHP": {
+            "m": 1.0,
+            "e": 10
+        },
+        "ballVx": 4.5,
+        "ballVy": 4.5,
+        "duration": 60,
+        "startDamage": 1,
+        "difficulty": "Easy"
+    },
+    {
+        "id": "exp_vs_10_50",
+        "labelAttacker": "EXP",
+        "labelBoss": "10^50",
+        "ballType": "exponential",
+        "ballColor": "#f43f5e",
+        "ballOutline": "#9f1239",
+        "bossHP": {
+            "m": 1.0,
+            "e": 50
+        },
+        "ballVx": 5.5,
+        "ballVy": 4.2,
+        "duration": 60,
+        "startDamage": 1,
+        "difficulty": "Hard"
+    },
+    {
+        "id": "multiplier_vs_10_20",
+        "labelAttacker": "MULT",
+        "labelBoss": "10^20",
+        "ballType": "multiplier",
+        "ballColor": "#10b981",
+        "ballOutline": "#065f46",
+        "bossHP": {
+            "m": 1.0,
+            "e": 20
+        },
+        "ballVx": 5.0,
+        "ballVy": 5.0,
+        "duration": 60,
+        "startDamage": 1,
+        "difficulty": "Normal"
+    },
+    {
+        "id": "factorial_vs_googol",
+        "labelAttacker": "x!",
+        "labelBoss": "GOOGLE",
+        "ballType": "factorial",
+        "ballColor": "#f59e0b",
+        "ballOutline": "#92400e",
+        "bossHP": {
+            "m": 1.0,
+            "e": 100
+        },
+        "ballVx": 4.8,
+        "ballVy": 5.2,
+        "duration": 60,
+        "startDamage": 1,
+        "difficulty": "Insane"
+    },
+    {
+        "id": "infinity_vs_googolplex",
+        "labelAttacker": "∞",
+        "labelBoss": "PLEX",
+        "ballType": "infinity",
+        "ballColor": "#8b5cf6",
+        "ballOutline": "#4c1d95",
+        "bossHP": {
+            "m": 1.0,
+            "e": 500
+        },
+        "ballVx": 6.0,
+        "ballVy": 4.5,
+        "duration": 60,
+        "startDamage": 1,
+        "difficulty": "Godly"
+    },
+    {
+        "id": "cube_vs_10_40",
+        "labelAttacker": "x³",
+        "labelBoss": "10^40",
+        "ballType": "cube",
+        "ballColor": "#3b82f6",
+        "ballOutline": "#1d4ed8",
+        "bossHP": {
+            "m": 1.0,
+            "e": 40
+        },
+        "ballVx": 5.5,
+        "ballVy": 4.5,
+        "duration": 60,
+        "startDamage": 1,
+        "difficulty": "Hard"
+    }
+]
